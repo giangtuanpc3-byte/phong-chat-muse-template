@@ -1,0 +1,1 @@
+{"description":"May chu phong chat Muse tu cai tren Cloudflare cua ban","name":"phong-chat-cua-ban","private":true,"scripts":{"deploy":"wrangler deploy","test":"node test-local.mjs"},"type":"module","version":"1.0.0"}
